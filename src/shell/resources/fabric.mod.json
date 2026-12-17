@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "quickworld",
+  "version": "1.0.0",
+  "name": "Quick World (秒开新世界 · 备用世界池)",
+  "description": "房主专用：支持在游戏内一键极速切换全新独立存档（含原版全部创世选项与GameRules），后台OS最低优先级静默预加载出生点区块确保录屏零卡顿，并滚动保留最近3局存档支持回溯。",
+  "authors": ["没钱买面包のcn"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.quickworld.shell.QuickWorldShellMod"],
+    "client": ["com.quickworld.shell.QuickWorldShellMod"],
+    "modmenu": ["com.quickworld.shell.QuickWorldModMenuIntegration"]
+  },
+  "mixins": ["quickworld.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "1.20.4"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "cnhub": "*"
+  }
+}
