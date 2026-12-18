@@ -44,7 +44,7 @@ public final class PixelUiHelper {
             return;
         }
         diskLoaded = true;
-        File f = new File("E:\\cursorProject\\mc-quick-world\\src\\shell\\resources\\assets\\quickworld\\textures\\gui\\ui_atlas.png");
+        File f = new File("src\\shell\\resources\\assets\\quickworld\\textures\\gui\\ui_atlas.png");
         if (!f.isFile()) return;
         try (FileInputStream fis = new FileInputStream(f)) {
             class_1011 img = class_1011.method_4309(fis);

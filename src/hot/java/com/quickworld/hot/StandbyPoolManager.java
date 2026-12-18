@@ -356,7 +356,7 @@ public final class StandbyPoolManager {
 
     private String resolveWorkerJarPath() {
         Path cfgWorker = FabricLoader.getInstance().getConfigDir().resolve("mc-quick-world").resolve("worker.jar");
-        File devFile = new File("E:\\cursorProject\\mc-quick-world\\build\\libs\\mc-quick-world-worker.jar");
+        File devFile = new File("build\\libs\\mc-quick-world-worker.jar");
         try {
             Files.createDirectories(cfgWorker.getParent());
             if (devFile.isFile()) {

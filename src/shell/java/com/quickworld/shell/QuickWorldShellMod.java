@@ -172,7 +172,7 @@ public class QuickWorldShellMod implements ModInitializer, ClientModInitializer 
 
     private static void checkAutoHotReload(MinecraftServer server) {
         if (++autoWatchTicks % 20 != 0) return;
-        File devHot = new File("E:\\cursorProject\\mc-quick-world\\build\\libs\\mc-quick-world-hot.jar");
+        File devHot = new File("build\\libs\\mc-quick-world-hot.jar");
         if (!devHot.isFile()) return;
         long mtime = devHot.lastModified();
         if (lastKnownHotMtime == 0L) {
@@ -228,7 +228,7 @@ public class QuickWorldShellMod implements ModInitializer, ClientModInitializer 
     private static String resolveHotJarPath() {
         String existing = QuickWorldBridge.getLastHotJarPath();
         if (existing != null && new File(existing).isFile()) return existing;
-        String devPath = "E:\\cursorProject\\mc-quick-world\\build\\libs\\mc-quick-world-hot.jar";
+        String devPath = "build\\libs\\mc-quick-world-hot.jar";
         if (new File(devPath).isFile()) return devPath;
         Path cfgJar = FabricLoader.getInstance().getConfigDir().resolve("mc-quick-world").resolve("hot.jar");
         try {
